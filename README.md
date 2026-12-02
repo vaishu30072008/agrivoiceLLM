@@ -1,49 +1,20 @@
-# AGRI VOICE - English, Tamil and Hindi
+🌱 AGRI VOICE
+Your Voice. Your Language. Your Farming Assistant.
 
-A beginner-friendly farming Q&A web app using FastAPI and the Gemini API.
+**Bridging the gap between farmers and technology through AI.**
 
-## 1. Requirements
-- Python 3.10 or newer
-- VS Code
-- A Gemini API key from Google AI Studio
+AGRI VOICE is an AI-powered multilingual farming assistant that makes agricultural information easier to access. Farmers can simply type or speak their questions in **English, Tamil, or Hindi** and receive AI-generated answers in their preferred language.
 
-## 2. Open the project
-Extract the ZIP, then open the extracted `AGRI_VOICE_AQ_English_Tamil_Hindi` folder in VS Code.
+🌾 What AGRI VOICE Does
 
-## 3. Create a virtual environment (Windows PowerShell)
-```powershell
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-```
+- **Ask Freely:** Get answers to everyday farming-related questions.
+- **Speak Naturally:** Ask questions using voice instead of typing.
+- **Understand Easily:** Receive responses in your preferred language.
+- **Listen to Answers:** Hear AI responses through voice output.
+- **Access Simply:** Use a clean, beginner-friendly interface.
 
-If PowerShell blocks activation, open Command Prompt and use:
-```bat
-.venv\Scripts\activate.bat
-```
+ 💡 Our Vision
 
-## 4. Install packages
-```bash
-pip install -r requirements.txt
-```
+To make agricultural knowledge more accessible, understandable and inclusive by bringing the power of AI closer to farmers.
 
-## 5. Add your API key
-- Rename `.env.example` to `.env`.
-- Open `.env`.
-- Replace `PASTE_YOUR_NEW_KEY_HERE` with your NEW key.
-- Do not share the key in chats, screenshots, GitHub, or frontend JavaScript.
-- Do not include quotation marks around the key.
-
-## 6. Run
-```bash
-uvicorn main:app --reload
-```
-Open `http://127.0.0.1:8000` in your browser.
-
-## 7. Stop
-Press `Ctrl + C` in the VS Code terminal.
-
-## Notes
-- The backend sends the key using the `x-goog-api-key` HTTP header.
-- If the selected model is unavailable to your account, change `GEMINI_MODEL` in `.env` to a model listed as available in your AI Studio account.
-- Browser speech recognition and speech synthesis support depends on your browser and device.
-- This is an educational information assistant, not a substitute for a local agricultural expert.
+**AGRI VOICE – Making every farmer's voice heard through AI. 🌱**
