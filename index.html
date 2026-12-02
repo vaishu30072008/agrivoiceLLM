@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AGRI VOICE | Farming Assistant</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="leaf">🌱</span><div><h1>AGRI VOICE</h1><p>Your friendly farming assistant</p></div></div>
+    <span class="tag">AI POWERED</span>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">GROW SMARTER WITH AI</p>
+        <h2>Ask. Learn. <span>Grow.</span></h2>
+        <p class="intro">Get simple farming information in English, தமிழ் or हिन्दी.</p>
+      </div>
+      <div class="hero-icon">🌾</div>
+    </section>
+
+    <section class="panel">
+      <label for="language">Choose your answer language</label>
+      <select id="language">
+        <option>English</option>
+        <option>Tamil</option>
+        <option>Hindi</option>
+      </select>
+
+      <label for="question">What would you like to know?</label>
+      <textarea id="question" rows="4" placeholder="Example: How can I improve soil health?"></textarea>
+      <div class="actions">
+        <button id="micBtn" class="secondary">🎙️ Speak</button>
+        <button id="askBtn" class="primary">Ask AGRI VOICE ↗</button>
+      </div>
+      <p id="status" class="status" aria-live="polite"></p>
+    </section>
+
+    <section class="panel answer-panel">
+      <div class="answer-heading"><h3>🌿 Your answer</h3><button id="speakBtn" class="small" disabled>🔊 Read aloud</button></div>
+      <div id="answer" class="answer">Your farming guidance will appear here.</div>
+    </section>
+
+    <section class="examples">
+      <h3>Try asking</h3>
+      <div class="example-grid">
+        <button class="example">How can I improve soil health?</button>
+        <button class="example">What are common signs of plant disease?</button>
+        <button class="example">How can I plan water use for my crops?</button>
+      </div>
+    </section>
+    <p class="disclaimer">AGRI VOICE provides general information. For crop-specific treatment decisions, consult a qualified local agricultural officer.</p>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
